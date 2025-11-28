@@ -50,3 +50,19 @@
 .rotate-y-180 {
   transform: rotateY(180deg);
 }
+/* Flip card */
+.transform-style-preserve-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Estilos para las páginas de formularios */
+.page-container {
+  padding-top: 80px; /* Para compensar el navbar fijo */
+  min-height: 100vh;
+}

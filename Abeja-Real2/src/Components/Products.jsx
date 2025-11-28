@@ -1,8 +1,14 @@
+import MielMultifloral from "/src/assets/MielMultifloral.png";
+import MielMonofloral from "/src/assets/MielMonofloral.png";
+import MielatoRoble from "/src/assets/MielatoRoble.png";
+import MielatoPino from "/src/assets/MielatoPino.png";
+import MielatoEucalipto from "/src/assets/MielatoEucalipto.png";
+
 import { useState } from "react";
 
 const products = [
   {
-    image: "/src/assets/Miel-Multifloral.png", 
+    image: MielMultifloral, 
     name: "Miel Multifloral",
     desc: "Miel obtenida de distintas flores silvestres, con sabor equilibrado y aroma floral.",
     options: [
@@ -12,7 +18,7 @@ const products = [
     ],
   },
   {
-    image: "/src/assets/Miel-Monofloral.png",
+    image: MielMonofloral,
     name: "Miel Monofloral",
     desc: "Miel de una única flor, con sabor más definido y aroma intenso.",
     options: [
@@ -22,7 +28,7 @@ const products = [
     ],
   },
   {
-    image: "/src/assets/Mielato-Roble.png",
+    image: MielatoRoble,
     name: "Mielato de Roble",
     desc: "Miel de roble, con sabor robusto y notas terrosas.",
     options: [
@@ -32,7 +38,7 @@ const products = [
     ],
   },
     {
-    image: "/src/assets/Mielato-Pino.png",
+    image: MielatoPino,
     name: "Mielato de Pino",
     desc: "Miel de pino, con sabor fresco y notas resinadas.",
     options: [
@@ -42,7 +48,7 @@ const products = [
     ],
   },
     {
-    image: "/src/assets/Mielato-Eucalipto.png",
+    image: MielatoEucalipto,
     name: "Mielato de Eucalipto",
     desc: "Miel de eucalipto, con sabor mentolado y notas frescas.",
     options: [
